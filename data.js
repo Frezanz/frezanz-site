@@ -1,0 +1,40 @@
+/* Content lives here so projects, notes and current focus can be changed without editing layout. */
+window.SITE_DATA = {
+  interests: {
+    cs:{title:'Computer Science',description:'The foundations that make software possible — from the behaviour of a machine to the structure of a program.',topics:['Programming fundamentals','Algorithms & data structures','Computer architecture','Operating systems','Software engineering'],related:'Workshop'},
+    ai:{title:'Artificial Intelligence',description:'How systems learn patterns, maintain context, and act — and what their underlying mechanisms actually do.',topics:['Neural networks','Machine learning','LLM architectures','Agent systems','Learning & memory mechanisms'],related:'UTAM / FREZANZ R1'},
+    systems:{title:'Computational Systems',description:'How information is represented and how simple structures combine into larger, adaptive systems.',topics:['Data structures','Information representation','Graphs & networks','Distributed systems','Computational models'],related:'UTAM'},
+    math:{title:'Mathematics',description:'A language for describing structure, uncertainty, change, and relationships precisely.',topics:['Discrete mathematics','Linear algebra','Probability & statistics','Mathematical reasoning'],related:'FREZANZ R1'},
+    human:{title:'Philosophy & Human Nature',description:'Questions about cognition, behaviour, knowledge, experience, and the assumptions used to understand reality.',topics:['Systems thinking','Cognitive processes','Human behaviour','Knowledge & intelligence','Questions about reality'],related:'Research notes'}
+  },
+  projects:[
+    {id:'utam',number:'01',name:'UTAM',status:'ONGOING EXPERIMENT',description:'An experiment exploring computational representations and alternative approaches to building intelligent systems.',motivation:'Investigate how information can be represented and processed through simpler computational structures.',idea:'A minimal, inspectable foundation for experimenting with representation and system behaviour.',implementation:'Early-stage work. The repository is the source of truth for current implementation details.',technologies:'JavaScript · computational experiments',repo:'https://github.com/Frezanz/utam',live:'https://utam-alpha.vercel.app',visual:'UTAM',code:'RELATION\n  ↘ NODE\n    ↘ STATE\n      ↘ CHANGE',numberVisual:'01 / EXPERIMENT'},
+    {id:'r1',number:'02',name:'FREZANZ R1',status:'RESEARCH DIRECTION',description:'An experimental architecture and research direction focused on fundamental mechanisms of intelligence, information, and computation.',motivation:'Explore how intelligence-related behaviours might be engineered from explicit underlying mechanisms.',idea:'Investigate the relationship between information, context, memory, and computation.',implementation:'Research direction with related public repositories; not presented as a completed architecture.',technologies:'Conceptual modelling · Python (R1 research repository)',repo:'https://github.com/Frezanz/frezanz-r1',live:'',visual:'R1',code:'INFORMATION\n  ↘ CONTEXT\n    ↘ MEMORY\n      ↘ PROCESS',numberVisual:'02 / RESEARCH'},
+    {id:'chakma',number:'03',name:'ChakmaLexicon',status:'INDEPENDENT PROJECT',description:'A digital language project focused on preserving, organizing, and making Chakma language knowledge accessible.',motivation:'Give language knowledge a structured digital place where it can be organized and explored.',idea:'A lexicon-oriented knowledge resource for Chakma language.',implementation:'Project repository is public; detailed product status and feature inventory are not asserted here.',technologies:'Web technologies · language data',repo:'https://github.com/Frezanz/ChakmaLexicon',live:'',visual:'𑄌𑄋𑄴𑄟',code:'LANGUAGE\n  ↘ WORD\n    ↘ MEANING\n      ↘ MEMORY',numberVisual:'03 / LANGUAGE'},
+    {id:'workshop',number:'04',name:'Workshop',status:'PERSONAL PROJECT',description:'A visual knowledge and capability inventory for organizing learning, topics, prerequisites, resources, and projects.',motivation:'Keep learning, ideas, and active work connected instead of scattered across tools.',idea:'A personal command centre for mapping knowledge and turning it into practical work.',implementation:'Repository describes it as a personal Workshop command centre; it remains an evolving project.',technologies:'JavaScript · web development',repo:'https://github.com/Frezanz/workshop',live:'',visual:'WORKSHOP',code:'KNOWLEDGE\n  ↘ TOPIC\n    ↘ PREREQUISITE\n      ↘ PROJECT',numberVisual:'04 / KNOWLEDGE'},
+    {id:'c3h',number:'05',name:'C3H',status:'EXPERIMENTAL PLATFORM',description:'An experimental platform direction for collaboration, research, groups, and independent projects.',motivation:'Explore a shared place for people to organize questions and work together.',idea:'A platform concept connecting groups, research, and project activity.',implementation:'Public repository exists; no live product status is claimed.',technologies:'JavaScript · web platform',repo:'https://github.com/Frezanz/C3H',live:'',visual:'C3H',code:'PEOPLE\n  ↘ GROUPS\n    ↘ RESEARCH\n      ↘ PROJECTS',numberVisual:'05 / COLLABORATION'}
+  ],
+  capabilities:[
+    {name:'Programming',items:'Python · JavaScript · HTML · CSS',level:'LEARNING / BUILDING'},
+    {name:'Frontend',items:'React · modern web development · interface design',level:'BUILDING'},
+    {name:'Backend',items:'APIs · databases · authentication',level:'EXPLORING'},
+    {name:'Infrastructure',items:'Git · GitHub · deployment · cloud platforms',level:'BUILDING'},
+    {name:'Artificial intelligence',items:'LLM experimentation · agents · model architectures',level:'EXPLORING'},
+    {name:'Tools & environment',items:'VS Code · Termux · Supabase · Netlify',level:'COMFORTABLE / LEARNING'}
+  ],
+  questions:[
+    {q:'How should information be represented computationally?',detail:'Representation shapes what a system can compare, connect, retrieve, and transform. I’m interested in structures that make relationships explicit and computation inspectable.',kind:'RESEARCH QUESTION'},
+    {q:'What are the minimum mechanisms required for learning?',detail:'A working hypothesis to investigate: learning may be decomposed into smaller mechanisms for state change, feedback, retention, and adaptation. The useful next step is to define testable components.',kind:'HYPOTHESIS TO TEST'},
+    {q:'Can intelligence emerge from simpler computational structures?',detail:'This is an open engineering question, not a claim that a particular architecture will produce general intelligence. It requires precise definitions, baselines, and experiments.',kind:'OPEN QUESTION'},
+    {q:'How should artificial systems develop context and memory?',detail:'Explore how identity, references, state, and retrieval can preserve useful context over time without making every operation depend on a large language representation.',kind:'DESIGN QUESTION'},
+    {q:'What makes a system adaptive?',detail:'Investigate the boundary between a system that reacts to input and one that changes its own future behaviour in response to experience.',kind:'RESEARCH QUESTION'},
+    {q:'What are the relationships between information, computation, and intelligence?',detail:'A broad direction for connecting formal representations, mechanisms of computation, and observable intelligent behaviour. It remains exploratory.',kind:'LONG-TERM QUESTION'}
+  ],
+  notes:[],
+  focus:[
+    {date:'CURRENT',title:'Strengthening foundations',detail:'Programming, mathematics, and computer science fundamentals.'},
+    {date:'ONGOING',title:'Computational representation',detail:'Thinking through IDs, structures, relations, and state in UTAM-related experiments.'},
+    {date:'ONGOING',title:'Intelligence mechanisms',detail:'Exploring context, memory, learning loops, and adaptive behaviour.'},
+    {date:'DIRECTION',title:'Independent software building',detail:'Developing practical projects while expanding engineering capability.'}
+  ]
+};
